@@ -1,0 +1,46 @@
+
+project:
+  name: "Car Price Prediction"
+  version: "2.0.0"
+  environment: "development"
+
+data:
+  raw_path: "data/raw/car_data.csv"
+  processed_path: "data/processed/"
+  external_path: "data/external/"
+
+model:
+  type: "ensemble"
+  base_models:
+    - "xgboost"
+    - "lightgbm"
+    - "catboost"
+    - "random_forest"
+  meta_model: "ridge"
+  n_folds: 5
+
+training:
+  test_size: 0.2
+  random_state: 42
+  use_gpu: false
+  batch_size: 1000
+
+features:
+  max_features: 100
+  correlation_threshold: 0.95
+  polynomial_degree: 2
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+  rate_limit: "100/minute"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/app.log"
+
+monitoring:
+  prometheus_enabled: true
+  metrics_port: 9090

@@ -1,0 +1,44 @@
+{
+  "xgboost": {
+    "n_estimators": 500,
+    "max_depth": 7,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 3,
+    "gamma": 0.1,
+    "reg_alpha": 0.01,
+    "reg_lambda": 0.01
+  },
+  "lightgbm": {
+    "n_estimators": 500,
+    "max_depth": -1,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_samples": 20,
+    "reg_alpha": 0.01,
+    "reg_lambda": 0.01
+  },
+  "catboost": {
+    "iterations": 500,
+    "depth": 7,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 3,
+    "border_count": 128
+  },
+  "random_forest": {
+    "n_estimators": 300,
+    "max_depth": 20,
+    "min_samples_split": 5,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt"
+  },
+  "ensemble": {
+    "meta_learner": "ridge",
+    "meta_alpha": 1.0,
+    "use_features": true,
+    "cv_folds": 5
+  }
+}

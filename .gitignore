@@ -1,0 +1,58 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+
+# ML Models
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# Logs
+logs/
+*.log
+
+# Streamlit
+.streamlit/secrets.toml
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# MLflow
+mlruns/
+
+# Dataset (optional if large)
+data/raw/
+
+
+# CatBoost logs
+catboost_info/
+
+# MLflow
+mlruns/
+
+# Virtual Environment
+.venv/
+venv/
+env/
